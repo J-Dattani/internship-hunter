@@ -1,6 +1,6 @@
-# New internships, 2026-12-24
+# New internships, 2026-12-25
 
-**2 new eligible internships found.**
+**0 new eligible internships found.**
 
 Minimum verified compensation: ₹25,000/month.
 
@@ -10,12 +10,10 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 | Portal | Company | Role | City | Work Mode | Posted | Monthly Equivalent | Stipend Details | Apply |
 |---|---|---|---|---|---|---:|---|---|
-| Indeed | Mantis Tech | Mobile Application Developer Intern | Remote | Hybrid | 2026-12-22 | ₹85,000 | ₹85,000 monthly | [Open](https://in.indeed.com/viewjob?jk=eff7b24e658b3e62) |
-| Indeed | Roima Intelligence India Pvt Ltd | Technical Intern - IT | Ahmedabad | Onsite | 2026-12-23 | ₹41,667 | ₹500,000 yearly | [Open](https://in.indeed.com/viewjob?jk=324cc9d483584009) |
 
 ## All 18 portals
 
-- **Indeed:** Searched, 16 eligible matches
+- **Indeed:** Searched, 17 eligible matches
 - **LinkedIn:** Searched, 0 eligible matches
 - **Naukri:** Searched, 0 eligible matches
 - **Glassdoor:** Searched, 0 eligible matches
@@ -36,11 +34,11 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 ## Search summary
 
-- Eligible results collected: 4
-- New jobs reported: 2
+- Eligible results collected: 0
+- New jobs reported: 0
 - Daily target: 30
 - Minimum monthly compensation: ₹25,000
 - Compensation must be disclosed and verifiable.
 - Only explicitly confirmed onsite/hybrid roles are included.
 
-Only 2 eligible new listings were found. The report has not been padded with duplicates, unverified salaries, or unsuitable work arrangements.
+Only 0 eligible new listings were found. The report has not been padded with duplicates, unverified salaries, or unsuitable work arrangements.
