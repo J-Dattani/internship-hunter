@@ -1,4 +1,4 @@
-# New internships, 2026-12-25
+# New internships, 2026-12-26
 
 **0 new eligible internships found.**
 
@@ -13,7 +13,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 ## All 18 portals
 
-- **Indeed:** Searched, 17 eligible matches
+- **Indeed:** Searched, 2 eligible matches
 - **LinkedIn:** Searched, 0 eligible matches
 - **Naukri:** Searched, 0 eligible matches
 - **Glassdoor:** Searched, 0 eligible matches
@@ -28,7 +28,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 - **Shine:** First page loaded; 0 candidate listings extracted
 - **National Career Service:** First page loaded; 0 candidate listings extracted
 - **Apna:** First page loaded; 0 candidate listings extracted
-- **FreshersNow:** First page loaded; 0 candidate listings extracted
+- **FreshersNow:** Access restricted (HTTP 403)
 - **LetsIntern:** First page loaded; 0 candidate listings extracted
 - **Youth4work:** Access restricted (HTTP 403)
 
