@@ -1,4 +1,4 @@
-# New internships, 2026-12-26
+# New internships, 2026-12-27
 
 **0 new eligible internships found.**
 
