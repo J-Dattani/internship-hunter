@@ -1,4 +1,4 @@
-# New internships, 2026-12-29
+# New internships, 2026-12-30
 
 **1 new eligible internships found.**
 
@@ -10,11 +10,11 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 | Portal | Company | Role | City | Work Mode | Posted | Monthly Equivalent | Stipend Details | Apply |
 |---|---|---|---|---|---|---:|---|---|
-| Indeed | Khelo Tech & Strategy Private Limited | AI Product Design Intern | Noida | Onsite | 2026-12-29 | ₹220,000 | ₹10,000 daily | [Open](https://in.indeed.com/viewjob?jk=6910d38e54adc6e8) |
+| Indeed | Eye Mantra Hospital | Product Technical Development Intern | Noida | Onsite | 2026-12-29 | ₹25,000 | ₹25,000 monthly | [Open](https://in.indeed.com/viewjob?jk=47a7571cced1a886) |
 
 ## All 18 portals
 
-- **Indeed:** Searched, 3 eligible matches
+- **Indeed:** Searched, 4 eligible matches
 - **LinkedIn:** Searched, 0 eligible matches
 - **Naukri:** Searched, 0 eligible matches
 - **Glassdoor:** Searched, 0 eligible matches
@@ -26,7 +26,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 - **Freshersworld:** Not searched: robots.txt disallows access or its availability could not be verified
 - **Hirist:** First page loaded; 0 candidate listings extracted
 - **TimesJobs:** First page loaded; 0 candidate listings extracted
-- **Shine:** First page loaded; 2 candidate listings extracted
+- **Shine:** First page loaded; 1 candidate listings extracted
 - **National Career Service:** First page loaded; 0 candidate listings extracted
 - **Apna:** First page loaded; 0 candidate listings extracted
 - **FreshersNow:** Access restricted (HTTP 403)
@@ -35,7 +35,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 ## Search summary
 
-- Eligible results collected: 1
+- Eligible results collected: 2
 - New jobs reported: 1
 - Daily target: 30
 - Minimum monthly compensation: ₹25,000
