@@ -1,6 +1,6 @@
-# New internships, 2026-12-30
+# New internships, 2026-12-31
 
-**1 new eligible internships found.**
+**0 new eligible internships found.**
 
 Minimum verified compensation: ₹25,000/month.
 
@@ -10,7 +10,6 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 | Portal | Company | Role | City | Work Mode | Posted | Monthly Equivalent | Stipend Details | Apply |
 |---|---|---|---|---|---|---:|---|---|
-| Indeed | Eye Mantra Hospital | Product Technical Development Intern | Noida | Onsite | 2026-12-29 | ₹25,000 | ₹25,000 monthly | [Open](https://in.indeed.com/viewjob?jk=47a7571cced1a886) |
 
 ## All 18 portals
 
@@ -26,7 +25,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 - **Freshersworld:** Not searched: robots.txt disallows access or its availability could not be verified
 - **Hirist:** First page loaded; 0 candidate listings extracted
 - **TimesJobs:** First page loaded; 0 candidate listings extracted
-- **Shine:** First page loaded; 1 candidate listings extracted
+- **Shine:** Access restricted (HTTP 403)
 - **National Career Service:** First page loaded; 0 candidate listings extracted
 - **Apna:** First page loaded; 0 candidate listings extracted
 - **FreshersNow:** Access restricted (HTTP 403)
@@ -35,11 +34,11 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 ## Search summary
 
-- Eligible results collected: 2
-- New jobs reported: 1
+- Eligible results collected: 0
+- New jobs reported: 0
 - Daily target: 30
 - Minimum monthly compensation: ₹25,000
 - Compensation must be disclosed and verifiable.
 - Only explicitly confirmed onsite/hybrid roles are included.
 
-Only 1 eligible new listings were found. The report has not been padded with duplicates, unverified salaries, or unsuitable work arrangements.
+Only 0 eligible new listings were found. The report has not been padded with duplicates, unverified salaries, or unsuitable work arrangements.
