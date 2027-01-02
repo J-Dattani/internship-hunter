@@ -1,4 +1,4 @@
-# New internships, 2027-01-01
+# New internships, 2027-01-02
 
 **0 new eligible internships found.**
 
@@ -13,7 +13,7 @@ Fully remote, unpaid, commission-only, and undisclosed-compensation listings are
 
 ## All 18 portals
 
-- **Indeed:** Searched, 2 eligible matches
+- **Indeed:** Searched, 0 eligible matches
 - **LinkedIn:** Searched, 0 eligible matches
 - **Naukri:** Searched, 0 eligible matches
 - **Glassdoor:** Searched, 0 eligible matches
